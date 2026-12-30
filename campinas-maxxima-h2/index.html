@@ -435,6 +435,13 @@ footer .logo{margin-bottom:24px}
 .lp-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:transparent;color:#242424;font-size:28px;line-height:1;cursor:pointer}
 .proof-photo.so-foto{grid-template-columns:minmax(0,560px);justify-content:center}
 </style>
+<style>
+.local-mapa{position:relative;display:block;width:100%;height:240px;margin:16px 0 0;overflow:hidden;border-radius:var(--raio,12px);isolation:isolate;user-select:none;-webkit-user-select:none;background:#ddd}
+.local-mapa iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;pointer-events:none!important}
+.local-mapa-bloqueio{position:absolute;inset:0;z-index:1;background:transparent;display:block}
+.local-nome{display:block;font-weight:700;margin-bottom:4px}
+.local-mapa-bloqueio,.local-mapa{-webkit-touch-callout:none}
+</style>
 <!-- Meta Pixel · MENTORES V3 -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -617,12 +624,13 @@ fbq('track','PageView');
     <h2>Como garantir sua vaga e chegar ao evento</h2>
     <div class="steps">
       <div class="step"><div class="n">1</div><h3>Garanta o ingresso</h3><p>Clique no botão acima e finalize a inscrição do ingresso de R$97.</p></div>
-      <div class="step"><div class="n">2</div><h3>Receba o local</h3><p>O local em Campinas é enviado após a inscrição.</p></div>
+      <div class="step"><div class="n">2</div><h3>Confira o local</h3><p>O evento será no Instituto Práxis, em Campinas.</p></div>
       <div class="step"><div class="n">3</div><h3>Esteja em Campinas</h3><p>Sábado, 09/01/2027, a partir das 9h, até as 15h.</p></div>
     </div>
     <div class="local">
       <h3>📍 Como chegar</h3>
-      <p>Local em Campinas: enviado após a inscrição</p>
+      <p><strong class="local-nome">Instituto Práxis — Auditório de eventos do Studio Muller</strong>Av. Eng. Carlos Stevenson, 79, Cambuí, Campinas - SP (ao lado do Hotel Vitória)</p>
+      <div class="local-mapa"><iframe src="https://www.google.com/maps?q=Studio%20Muller%2C%20Instituto%20Pr%C3%A1xis%2C%20Av.%20Eng.%20Carlos%20Stevenson%2C%2079%2C%20Cambu%C3%AD%2C%20Campinas%20-%20SP&amp;hl=pt-BR&amp;z=16&amp;output=embed" title="Mapa do Instituto Práxis em Campinas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1" inert></iframe><div class="local-mapa-bloqueio" aria-hidden="true"></div></div>
     </div>
   </div>
 </section>
@@ -702,7 +710,7 @@ fbq('track','PageView');
   <div class="wrap">
     <h2>Perguntas Frequentes</h2>
     <div class="faq">
-      <details><summary>Quando e onde vai ser o evento?</summary><p>No sábado, 09/01/2027, das 9h às 15h, em Campinas (SP). Local em Campinas: enviado após a inscrição.</p></details>
+      <details><summary>Quando e onde vai ser o evento?</summary><p>No sábado, 09/01/2027, das 9h às 15h, em Campinas (SP). Instituto Práxis — Auditório de eventos do Studio Muller, Av. Eng. Carlos Stevenson, 79, Cambuí, Campinas - SP (ao lado do Hotel Vitória).</p></details>
       <details><summary>Quanto custa e como eu pago?</summary><p>O ingresso custa R$97.</p></details>
       <details><summary>O pagamento é seguro?</summary><p>O pagamento é feito no checkout da Hubla. O uso dos seus dados está descrito na <a href="https://mentoresdoreino.pages.dev/politica-de-privacidade/">Política de Privacidade</a>.</p></details>
       <details><summary>Funciona para mim se eu não vendo mentoria?</summary><p>O Mini Evento é pensado para quem vende mentoria ou serviço e quer vender cara a cara, numa sala de cerca de 20 pessoas.</p></details>

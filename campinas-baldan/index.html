@@ -356,6 +356,13 @@ footer .reino-v8-symbol{width:56px;height:56px;margin:8px auto 32px}
 .lp-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:transparent;color:#242424;font-size:28px;line-height:1;cursor:pointer}
 .proof-photo.so-foto{grid-template-columns:minmax(0,560px);justify-content:center}
 </style>
+<style>
+.local-mapa{position:relative;display:block;width:100%;height:240px;margin:16px 0 0;overflow:hidden;border-radius:var(--raio,12px);isolation:isolate;user-select:none;-webkit-user-select:none;background:#ddd}
+.local-mapa iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;pointer-events:none!important}
+.local-mapa-bloqueio{position:absolute;inset:0;z-index:1;background:transparent;display:block}
+.local-nome{display:block;font-weight:700;margin-bottom:4px}
+.local-mapa-bloqueio,.local-mapa{-webkit-touch-callout:none}
+</style>
 <!-- Meta Pixel · MENTORES V3 -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -451,7 +458,7 @@ fbq('track','PageView');
       <h2>Um sábado inteiro, das 9h às 15h.</h2>
       <ul class="timeline">
         <li><b>9h · Começa</b><span>Sábado, 09/01/2027, em Campinas (SP)</span></li>
-        <li><b>Local</b><span>Local em Campinas: enviado após a inscrição</span></li>
+        <li><b>Local</b><span><strong class="local-nome">Instituto Práxis — Auditório de eventos do Studio Muller</strong>Av. Eng. Carlos Stevenson, 79, Cambuí, Campinas - SP (ao lado do Hotel Vitória)</span><div class="local-mapa"><iframe src="https://www.google.com/maps?q=Studio%20Muller%2C%20Instituto%20Pr%C3%A1xis%2C%20Av.%20Eng.%20Carlos%20Stevenson%2C%2079%2C%20Cambu%C3%AD%2C%20Campinas%20-%20SP&amp;hl=pt-BR&amp;z=16&amp;output=embed" title="Mapa do Instituto Práxis em Campinas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1" inert></iframe><div class="local-mapa-bloqueio" aria-hidden="true"></div></div></li>
         <li><b>15h · Termina</b><span>Com o plano do seu Mini Evento</span></li>
       </ul>
     </div>
@@ -490,7 +497,7 @@ fbq('track','PageView');
         <ul>
           <li>Sábado, das 9h às 15h, com Mateus Menezes</li>
           <li>Os cinco temas: 52 semanas vendendo, chega de lançamento, evento em 7 dias, 20 pessoas bastam e do ingresso ao contrato</li>
-          <li>Local em Campinas: enviado após a inscrição</li>
+          <li>Instituto Práxis — Auditório de eventos do Studio Muller, Av. Eng. Carlos Stevenson, 79, Cambuí, Campinas - SP (ao lado do Hotel Vitória)</li>
         </ul>
       </div>
       <div class="r">
@@ -522,7 +529,7 @@ fbq('track','PageView');
     <div class="kicker">Dúvidas</div>
     <h2>Perguntas frequentes</h2>
     <div class="faq">
-      <details><summary>Quando e onde acontece?</summary><p>Sábado, 09/01/2027, das 9h às 15h, em Campinas (SP). Local em Campinas: enviado após a inscrição.</p></details>
+      <details><summary>Quando e onde acontece?</summary><p>Sábado, 09/01/2027, das 9h às 15h, em Campinas (SP). Instituto Práxis — Auditório de eventos do Studio Muller, Av. Eng. Carlos Stevenson, 79, Cambuí, Campinas - SP (ao lado do Hotel Vitória).</p></details>
       <details><summary>Quanto custa o ingresso?</summary><p>R$97.</p></details>
       <details><summary>Para quem é o evento?</summary><p>Para quem vende mentoria ou serviço e quer vender cara a cara, com um Mini Evento de cerca de 20 pessoas.</p></details>
     </div>
